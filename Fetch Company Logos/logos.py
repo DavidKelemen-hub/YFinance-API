@@ -3,7 +3,7 @@ import requests
 import os
 import time
 
-JSON_FILE = "nyse_new_tickers.json"
+JSON_FILE = "C:\Repos\YFinance-API\combined_tickers.json"
 OUTPUT_DIR = "nyse_logos"
 TOKEN = "pk_WxmAqhBOQY2ioXO5HqBHQA"  # <-- replace with your token
 os.makedirs(OUTPUT_DIR, exist_ok=True)
