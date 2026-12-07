@@ -4,7 +4,10 @@ import pyodbc
 import pandas as pd
 from decimal import Decimal, ROUND_HALF_UP, InvalidOperation
 import time
+import sys
 
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 # ---------- CONFIG ----------
 JSON_FILE = "combined_tickers.json"
 DB_NAME = "StockData"

@@ -24027,6 +24027,90 @@
     {
       "symbol": "ZYME",
       "name": "Zymeworks Inc."
-    }
+    },
+    {
+    "symbol": "ANT",
+    "name": "Anthropic, PBC"
+  },
+  {
+    "symbol": "SPCX",
+    "name": "Space Exploration Technologies Corp."
+  },
+  {
+    "symbol": "INIO",
+    "name": "Innio"
+  },
+  {
+    "symbol": "QNT",
+    "name": "Quantinuum"
+  },
+  {
+    "symbol": "BSP",
+    "name": "Bending Spoons S.p.A."
+  },
+  {
+    "symbol": "JMKE",
+    "name": "Jersey Mike's Subs Inc."
+  },
+  {
+    "symbol": "DPC",
+    "name": "DPC Holdings"
+  },
+  {
+    "symbol": "EROC",
+    "name": "ERock"
+  },
+  {
+    "symbol": "LFTO",
+    "name": "Liftoff Mobile"
+  },
+  {
+    "symbol": "CSQR",
+    "name": "Csquare"
+  },
+  {
+    "symbol": "STDN",
+    "name": "Standard Nuclear"
+  },
+  {
+    "symbol": "PBLS",
+    "name": "Parabilis Medicines"
+  },
+  {
+    "symbol": "ITG",
+    "name": "ITG"
+  },
+  {
+    "symbol": "SIND",
+    "name": "Sinda"
+  },
+  {
+    "symbol": "LIME",
+    "name": "Lime"
+  },
+  {
+    "symbol": "KARD",
+    "name": "Kardigan"
+  },
+  {
+    "symbol": "BRVE",
+    "name": "Braveheart Bio, Inc."
+  },
+  {
+    "symbol": "LTGO",
+    "name": "Latigo Biotherapeutics, Inc."
+  },
+  {
+    "symbol": "APMD",
+    "name": "Apnimed, Inc."
+  },
+  {
+    "symbol": "ATTO",
+    "name": "Attovia Therapeutics, Inc."
+  },
+  {
+    "symbol": "REF",
+    "name": "Reformation Inc."
+  }
   ]
 }

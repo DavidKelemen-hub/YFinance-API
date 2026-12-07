@@ -6,7 +6,7 @@ from decimal import Decimal, ROUND_HALF_UP, InvalidOperation
 # ---------- CONFIG ----------
 SERVER = "localhost"
 DB_NAME = "StockData"
-SYMBOL = "TIC"        # <<< CHANGE THIS
+SYMBOL = "MSFT"        # <<< CHANGE THIS
 PERIOD = "max"
 # ---------------------------
 
